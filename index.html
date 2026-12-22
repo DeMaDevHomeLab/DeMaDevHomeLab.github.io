@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeMaDevHomeLab</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      max-width: 46rem;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      font-size: 1.05rem;
+    }
+    h1 { margin-bottom: 0.25rem; }
+    .tag { color: #667; font-weight: normal; }
+    main > p { opacity: .85; }
+    .card {
+      border: 1px solid rgba(128,128,128,.3);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin: 1.5rem 0;
+    }
+    .card h2 { margin: 0 0 .5rem; font-size: 1.25rem; }
+    .card ul { margin: .5rem 0 0; padding-left: 1.25rem; }
+    .badge {
+      display: inline-block;
+      font-size: .8rem;
+      padding: .1rem .55rem;
+      border-radius: 999px;
+      border: 1px solid rgba(128,128,128,.4);
+      margin-right: .35rem;
+    }
+    footer { margin-top: 3rem; font-size: .9rem; opacity: .7; }
+  </style>
+</head>
+<body>
+  <h1>DeMaDevHomeLab</h1>
+  <main>
+    <p>Esperimenti e strumenti per il <em>home lab</em>: piccole utility
+    scriptabili, orientate alla privacy e senza dipendenze esterne.</p>
+
+    <div class="card">
+      <h2>AnalisiFotografie</h2>
+      <span class="badge">Python</span>
+      <span class="badge">CLI</span>
+      <span class="badge">CC&nbsp;BY&nbsp;4.0</span>
+      <p>Strumento locale per l'analisi e l'organizzazione di foto e video:
+      catalogazione, raggruppamento e spostamento dei file in archivi
+      ordinati (es. <code>video/AAAA/NN_Mese</code>), con deduplicazione,
+      log e flusso testato end-to-end.</p>
+      <ul>
+        <li>Scritto in Python <strong>stdlib-only</strong>: nessuna dipendenza,
+        clonabile e utilizzabile subito.</li>
+        <li>Progetto privato; disponibile su richiesta.</li>
+      </ul>
+    </div>
+
+    <p>Altri progetti in arrivo.</p>
+  </main>
+  <footer>
+    <p>Contenuti e codice: <a href="https://creativecommons.org/licenses/by/4.0/">CC&nbsp;BY&nbsp;4.0</a>.
+    Questo sito è ospitato da GitHub Pages.</p>
+  </footer>
+</body>
+</html>
